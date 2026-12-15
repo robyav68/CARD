@@ -1,0 +1,19 @@
+STAYIRPINIA DIGITAL CARD – INSTALLAZIONE GRATUITA
+
+CONTENUTO
+- index.html: carta digitale bilingue
+- manifest.webmanifest e service-worker.js: supporto installazione PWA
+- icone per Android e iPhone
+
+PUBBLICAZIONE GRATUITA CON GITHUB PAGES
+1. Crea un repository GitHub (ad esempio stayirpinia-digital-card).
+2. Carica TUTTI i file di questa cartella nella radice del repository.
+3. In Settings > Pages scegli Deploy from a branch, branch main, folder / (root), poi Save.
+4. Attendi la pubblicazione: l'indirizzo sarà https://TUO-UTENTE.github.io/stayirpinia-digital-card/
+5. Apri l'indirizzo da smartphone. Su Android usa “Installa app”/“Aggiungi a schermata Home”. Su iPhone: Condividi > Aggiungi alla schermata Home.
+
+IMPORTANTE
+- Questa è una web app installabile (PWA), NON una carta nativa Apple Wallet/Google Wallet.
+- L'apertura porta continua a inviare il collegamento GET al webhook Make già presente nel file originale, in un iframe invisibile. Il colore verde segnala il clic, non conferma fisicamente l'apertura.
+- Il collegamento Make contiene una chiave condivisa: chiunque abbia accesso alla pagina può tentare di richiamare il webhook. Prima di distribuirla pubblicamente è consigliabile proteggere il comando lato Make/serratura.
+- La PWA richiede pubblicazione su HTTPS per installazione e service worker.

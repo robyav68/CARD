@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "StayIrpinia Rooms – Digital Guest Card",
+  "short_name": "StayIrpinia",
+  "description": "Wi-Fi, contatti, apertura porta e Welcome Book.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1a3a2a",
+  "theme_color": "#1a3a2a",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
